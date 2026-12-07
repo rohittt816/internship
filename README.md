@@ -1,5 +1,5 @@
-# Updated Internship content
+# Internship content
 
-learning git and github second
+learning git and github 
 
-updated.....
+update complete
